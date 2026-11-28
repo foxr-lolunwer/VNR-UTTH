@@ -7,9 +7,9 @@
 🌐 [Chinese Version / 中文版](README_zh.md)
 
 ## Version Info
-* **MOD Ver:** `Neo 1.8.4`
-* **VNR Ver:** `v2.11 - "Tokyo Bay Finale"` (2026.6.22)
-* **UTTNH Ver:** `Jan 11, 2026`
+* **MOD Ver:** `Neo 1.9.2`
+* **VNR Ver:** `v3.6 - "The Longest Day"` (2026.11.28)
+* **UTTNH Ver:** `2026.10.30`
 
 ## 🔗 Quick Links
 * **Steam Workshop:** [Subscribe Here](https://steamcommunity.com/sharedfiles/filedetails/?id=3164741523)

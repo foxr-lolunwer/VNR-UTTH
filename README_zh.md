@@ -7,9 +7,9 @@
 🌐 [English Version / 英文版](README.md)
 
 ## 当前版本信息
-* **MOD 版本:** `Neo 1.8.4`
-* **VNR 版本:** `v2.11 - "Tokyo Bay Finale"` (2026.6.22)
-* **UTTNH 版本:** `Jan 11, 2026`
+* **MOD 版本:** `Neo 1.9.2`
+* **VNR 版本:** `v3.6 - "最长一日"` (2026.6.22)
+* **UTTNH 版本:** `2026.10.30`
 
 ## 🔗 快速链接
 * **Steam 工作坊:** [点击订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3164741523)
