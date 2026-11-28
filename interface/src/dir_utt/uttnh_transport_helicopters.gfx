@@ -1,0 +1,30 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_archetype_transport_helicopter_equipment_medium"
+        texturefile = "gfx/interface/technologies/GEN/AIR/UH1.dds"
+    }
+    spriteType = {
+        name = "GFX_transport_helicopter_equipment_medium"
+        texturefile = "gfx/interface/technologies/GEN/AIR/UH1.dds"
+    }
+    spriteType = {
+        name = "GFX_transport_helicopter_equipment_1_medium"
+        texturefile = "gfx/interface/technologies/GEN/AIR/UH1.dds"
+    }
+    spriteType = {
+        name = "GFX_transport_helicopter_equipment_2_medium"
+        texturefile = "gfx/interface/technologies/GEN/AIR/UH3.dds"
+    }
+    spriteType = {
+        name = "GFX_transport_helicopter_equipment_3_medium"
+        texturefile = "gfx/interface/technologies/GEN/AIR/UH4.dds"
+    }
+    spriteType = {
+        name = "GFX_transport_helicopter_equipment_4_medium"
+        texturefile = "gfx/interface/technologies/GEN/AIR/UH5.dds"
+    }
+    spriteType = {
+        name = "GFX_transport_helicopter_equipment_5_medium"
+        texturefile = "gfx/interface/technologies/GEN/AIR/UH6.dds"
+    }
+}

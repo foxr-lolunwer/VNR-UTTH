@@ -1,0 +1,4 @@
+spriteTypes = {
+    spriteType = { name = "GFX_quiet_nuclear_propulsion_medium" texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/sub_quiet_nuclear_engine.dds" }
+    spriteType = { name = "GFX_SMI_sub_ship_quiet_nuclear_engine_1" texturefile = "gfx/interface/equipmentdesigner/naval/modules/icons/sub_quiet_nuclear_engine.dds" }
+}

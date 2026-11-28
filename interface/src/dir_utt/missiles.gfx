@@ -1,0 +1,30 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_aam_medium"
+		texturefile = "gfx/interface/technologies/missiles/mraam.dds"
+	}
+	SpriteType = {
+		name = "GFX_aam_2_medium"
+		texturefile = "gfx/interface/technologies/missiles/mraam1.dds"
+	}
+	SpriteType = {
+		name = "GFX_aam_3_medium"
+		texturefile = "gfx/interface/technologies/missiles/mraam2.dds"
+	}
+	SpriteType = {
+		name = "GFX_aam_4_medium"
+		texturefile = "gfx/interface/technologies/missiles/mraam3.dds"
+	}
+	SpriteType = {
+		name = "GFX_laam_medium"
+		texturefile = "gfx/interface/technologies/missiles/lraam1.dds"
+	}
+	SpriteType = {
+		name = "GFX_laam_2_medium"
+		texturefile = "gfx/interface/technologies/missiles/lraam2.dds"
+	}
+	SpriteType = {
+		name = "GFX_saam_medium"
+		texturefile = "gfx/interface/technologies/missiles/saam1.dds"
+	}
+}

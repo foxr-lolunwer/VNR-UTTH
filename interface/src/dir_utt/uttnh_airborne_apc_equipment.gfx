@@ -1,0 +1,10 @@
+spriteTypes = {
+    spriteType = { name = "GFX_amechanized_equipment_0_medium" texturefile = "gfx/interface/technologies/FRA/LAND/MECH5.dds" }
+    spriteType = { name = "GFX_CZE_amechanized_equipment_0_medium" texturefile = "gfx/interface/technologies/CZE/LAND/MECH5.dds" }
+    spriteType = { name = "GFX_FRA_amechanized_equipment_0_medium" texturefile = "gfx/interface/technologies/FRA/LAND/LWS4.dds" }
+    spriteType = { name = "GFX_JAP_amechanized_equipment_0_medium" texturefile = "gfx/interface/technologies/JAP/LAND/LWS4.dds" }
+    spriteType = { name = "GFX_ENG_amechanized_equipment_0_medium" texturefile = "gfx/interface/technologies/ENG/LAND/PM1.dds" }
+    spriteType = { name = "GFX_SOV_amechanized_equipment_0_medium" texturefile = "gfx/interface/technologies/SOV/LAND/PM1.dds" }
+    spriteType = { name = "GFX_USA_amechanized_equipment_0_medium" texturefile = "gfx/interface/technologies/USA/LAND/PM1.dds" }
+    spriteType = { name = "GFX_POL_amechanized_equipment_0_medium" texturefile = "gfx/interface/technologies/SOV/LAND/MECH5.dds" }
+}

@@ -1,0 +1,17 @@
+spriteTypes = {
+    spriteType = { name = "GFX_modern_helicopter_recon_tech_medium" texturefile = "gfx/interface/technologies/sp_aircraft_artillery_observers.dds" }
+    spriteType = { name = "GFX_unit_modern_helicopter_recon_icon_medium" texturefile = "gfx/interface/counters/divisions_large/unit_helicopter_recon_icon.dds" noOfFrames = 2 legacy_lazy_load = no }
+    spriteType = { name = "GFX_unit_modern_helicopter_recon_icon_medium_white" texturefile = "gfx/interface/counters/divisions_small/onmap_unit_helicopter_recon_icon.dds" noOfFrames = 2 legacy_lazy_load = no }
+    spriteType = { name = "GFX_unit_modern_helicopter_recon_icon_small" texturefile = "gfx/texticons/helicopter_recon_icon_small.dds" noOfFrames = 2 legacy_lazy_load = no }
+    spriteType = { name = "GFX_unit_modern_helicopter_recon_icon_small_texticon" texturefile = "gfx/texticons/helicopter_recon_icon_small.dds" noOfFrames = 2 legacy_lazy_load = no }
+    spriteType = { name = "GFX_modern_helicopter_field_hospital_tech_medium" texturefile = "gfx/interface/technologies/sp_aircraft_med_evac.dds" }
+    spriteType = { name = "GFX_unit_modern_helicopter_field_hospital_icon_medium" texturefile = "gfx/interface/counters/divisions_large/unit_helicopter_field_hospital_icon.dds" noOfFrames = 2 legacy_lazy_load = no }
+    spriteType = { name = "GFX_unit_modern_helicopter_field_hospital_icon_medium_white" texturefile = "gfx/interface/counters/divisions_small/onmap_unit_helicopter_field_hospital_icon.dds" noOfFrames = 2 legacy_lazy_load = no }
+    spriteType = { name = "GFX_unit_modern_helicopter_field_hospital_icon_small" texturefile = "gfx/texticons/helicopter_field_hospital_icon_small.dds" noOfFrames = 2 legacy_lazy_load = no }
+    spriteType = { name = "GFX_unit_modern_helicopter_field_hospital_icon_small_texticon" texturefile = "gfx/texticons/helicopter_field_hospital_icon_small.dds" noOfFrames = 2 legacy_lazy_load = no }
+    spriteType = { name = "GFX_modern_helicopter_transport_tech_medium" texturefile = "gfx/interface/technologies/sp_aircraft_transport_pods.dds" }
+    spriteType = { name = "GFX_unit_modern_helicopter_transport_icon_medium" texturefile = "gfx/interface/counters/divisions_large/unit_helicopter_transport_icon.dds" noOfFrames = 2 legacy_lazy_load = no }
+    spriteType = { name = "GFX_unit_modern_helicopter_transport_icon_medium_white" texturefile = "gfx/interface/counters/divisions_small/onmap_unit_helicopter_transport_icon.dds" noOfFrames = 2 legacy_lazy_load = no }
+    spriteType = { name = "GFX_unit_modern_helicopter_transport_icon_small" texturefile = "gfx/texticons/helicopter_transport_icon_small.dds" noOfFrames = 2 legacy_lazy_load = no }
+    spriteType = { name = "GFX_unit_modern_helicopter_transport_icon_small_texticon" texturefile = "gfx/texticons/helicopter_transport_icon_small.dds" noOfFrames = 2 legacy_lazy_load = no }
+}

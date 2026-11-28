@@ -1,0 +1,17 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_uttnh_aligned_USA_hv6"
+		textureFile = "gfx/interface/technologies/USA/LAND/hv6.dds"
+		effectFile = "gfx/FX/uttnh_tank_icon_up4.shader"
+	}
+	spriteType = {
+		name = "GFX_uttnh_aligned_USA_hv6AA"
+		textureFile = "gfx/interface/technologies/USA/LAND/hv6AA.dds"
+		effectFile = "gfx/FX/uttnh_tank_icon_up4.shader"
+	}
+	spriteType = {
+		name = "GFX_uttnh_aligned_USA_hv6SPG"
+		textureFile = "gfx/interface/technologies/USA/LAND/hv6SPG.dds"
+		effectFile = "gfx/FX/uttnh_tank_icon_up4.shader"
+	}
+}

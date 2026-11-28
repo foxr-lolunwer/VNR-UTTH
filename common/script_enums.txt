@@ -255,6 +255,7 @@ script_enum_equipment_bonus_type = {
 	heavy_mechanized_equipment_4
 	heavy_mechanized_equipment_5
 	amechanized_equipment
+	amechanized_equipment_0
 	amechanized_equipment_1
 	amechanized_equipment_2
 	amechanized_equipment_3

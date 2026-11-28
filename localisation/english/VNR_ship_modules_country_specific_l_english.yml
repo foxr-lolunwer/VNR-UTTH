@@ -324,14 +324,14 @@
  GER_ship_light_battery_1_short: "Single 10.5cm SK L/45"
  GER_ship_light_battery_1_double: "10.5cm SK L/45"
  GER_ship_light_battery_1_double_short: "Twin 10.5cm SK L/45"
- GER_ship_light_battery_2: "10.5cm SK C/32"
- GER_ship_light_battery_2_short: "Single 10.5cm SK C/32"
- GER_ship_light_battery_2_double: "10.5cm SK C/32"
- GER_ship_light_battery_2_double_short: "Twin 10.5cm SK C/32"
- GER_ship_light_battery_3: "12.7cm SK C/34"
- GER_ship_light_battery_3_short: "Single 12.7cm SK C/34"
- GER_ship_light_battery_3_double: "12.7cm SK C/34"
- GER_ship_light_battery_3_double_short: "Twin 12.7cm SK C/34"
+ GER_ship_light_battery_2: "12.7cm SK C/34"
+ GER_ship_light_battery_2_short: "Single 12.7cm SK C/34"
+ GER_ship_light_battery_2_double: "12.7cm SK C/34"
+ GER_ship_light_battery_2_double_short: "Twin 12.7cm SK C/34"
+ GER_ship_light_battery_3: "12.7cm KM41"
+ GER_ship_light_battery_3_short: "Single 12.7cm KM41"
+ GER_ship_light_battery_3_double: "12.7cm KM41"
+ GER_ship_light_battery_3_double_short: "Twin 12.7cm KM41"
  GER_ship_light_battery_4: "15cm SK L/45"
  GER_ship_light_battery_4_short: "Single 15cm SK L/45"
  GER_ship_light_battery_4_double: "15cm SK L/45"
@@ -509,7 +509,6 @@
  JAP_ship_armor_cruiser_2: "100mm Belt/60mm Deck"
  JAP_ship_armor_cruiser_3: "127mm Belt/60mm Deck"
  JAP_ship_armor_cruiser_4: "145mm Belt/65mm Deck"
- JAP_ship_armor_carrier_deck: "79mm Flight Deck"
  
 ### United States ###
  USA_ship_light_battery_1: "4in/50 Mk 9"
@@ -678,7 +677,6 @@
  USA_ship_armor_cruiser_2: "4in Belt/1.75in Deck"
  USA_ship_armor_cruiser_3: "5in Belt/2.25in Deck"
  USA_ship_armor_cruiser_4: "6in Belt/3.75in Deck"
- USA_ship_armor_carrier_deck: "3.5in Flight Deck"
  
 ### United Kingdom ###
  ENG_ship_light_battery_1: "4.7in/45 BL Mk I"
@@ -847,7 +845,6 @@
  ENG_ship_armor_cruiser_2: "4in Belt/2in Deck"
  ENG_ship_armor_cruiser_3: "4.5in Belt/2in Deck"
  ENG_ship_armor_cruiser_4: "4.5in Belt/4in Deck"
- ENG_ship_armor_carrier_deck: "3in Flight Deck"
  
 ### Canada and Australia ###
  CAN_ship_light_battery_1: "4.7in/45 BL Mk I"
@@ -1016,7 +1013,6 @@
  CAN_ship_armor_cruiser_2: "4in Belt/2in Deck"
  CAN_ship_armor_cruiser_3: "4.5in Belt/2in Deck"
  CAN_ship_armor_cruiser_4: "4.5in Belt/4in Deck"
- CAN_ship_armor_carrier_deck: "3in Flight Deck"
  
  AST_ship_light_battery_1: "4.7in/45 BL Mk I"
  AST_ship_light_battery_1_short: "Single 4.7in/45 BL Mk I"
@@ -1184,7 +1180,6 @@
  AST_ship_armor_cruiser_2: "4in Belt/2in Deck"
  AST_ship_armor_cruiser_3: "4.5in Belt/2in Deck"
  AST_ship_armor_cruiser_4: "4.5in Belt/4in Deck"
- AST_ship_armor_carrier_deck: "3in Flight Deck"
  
 ### France ###
  FRA_ship_light_battery_1: "130mm/40 Model 1919"
@@ -1498,7 +1493,6 @@
  SOV_ship_armor_cruiser_2: "50mm Belt/50mm Deck"
  SOV_ship_armor_cruiser_3: "70mm Belt/50mm Deck"
  SOV_ship_armor_cruiser_4: "100mm Belt/50mm Deck"
- SOV_ship_armor_carrier_deck: "50mm Flight Deck"
  
 ### Italy ###
  ITA_ship_light_battery_1: "102mm/35 Model 1914"
@@ -2027,3 +2021,30 @@
  GRE_ship_heavy_battery_small_1_triple_short: "Triple BL 9.2-inch Mk IX"
  GRE_ship_heavy_battery_small_1_quad: "BL 9.2-inch Mk IX"
  GRE_ship_heavy_battery_small_1_quad_short: "Quad BL 9.2-inch Mk IX"
+
+ ENG_ship_heavy_battery_tiny_2: "BL 14-inch/45 Mk VII"
+ ENG_ship_heavy_battery_tiny_2_short: "Twin BL 14-inch/45 Mk VII"
+ ENG_ship_heavy_battery_tiny_2_triple: "BL 14-inch/45 Mk VII"
+ ENG_ship_heavy_battery_tiny_2_triple_short: "Triple BL 14-inch/45 Mk VII"
+ ENG_ship_heavy_battery_tiny_2_quad: "BL 14-inch/45 Mk VII"
+ ENG_ship_heavy_battery_tiny_2_quad_short: "Quad BL 14-inch/45 Mk VII"
+ ENG_ship_heavy_battery_small_2: "BL 15-inch/42 Mk I"
+ ENG_ship_heavy_battery_small_2_short: "Twin BL 15-inch/42 Mk I"
+ ENG_ship_heavy_battery_small_2_triple: "BL 15-inch/42 Mk I"
+ ENG_ship_heavy_battery_small_2_triple_short: "Triple BL 15-inch/42 Mk I"
+ ENG_ship_heavy_battery_small_2_quad: "BL 15-inch/42 Mk I"
+ ENG_ship_heavy_battery_small_2_quad_short: "Quad BL 15-inch/42 Mk I"
+ GER_ship_heavy_battery_small_2: "38cm SK C/34"
+ GER_ship_heavy_battery_small_2_short: "Twin 38cm SK C/34"
+ GER_ship_heavy_battery_small_2_triple: "38cm SK C/34"
+ GER_ship_heavy_battery_small_2_triple_short: "Triple 38cm SK C/34"
+ GER_ship_heavy_battery_small_2_quad: "38cm SK C/34"
+ GER_ship_heavy_battery_small_2_quad_short: "Quad 38cm SK C/34"
+ FRA_ship_heavy_battery_tiny_2: "330mm/50 Model 1931"
+ FRA_ship_heavy_battery_tiny_2_short: "Twin 330mm/50 Model 1931"
+ FRA_ship_heavy_battery_tiny_2_triple: "330mm/50 Model 1931"
+ FRA_ship_heavy_battery_tiny_2_triple_short: "Triple 330mm/50 Model 1931"
+ FRA_ship_heavy_battery_tiny_2_quad: "330mm/50 Model 1931"
+ FRA_ship_heavy_battery_tiny_2_quad_short: "Quad 330mm/50 Model 1931"
+ USA_ship_secondaries_1_big: "8-in Mk.9"
+ USA_ship_secondaries_1_big_short: "Twin 8-in Mk.9 Group"

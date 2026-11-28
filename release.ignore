@@ -10,3 +10,4 @@ interface/src
 release.ignore
 workshop-desc.txt
 descriptor.mod
+!thumbnail.png

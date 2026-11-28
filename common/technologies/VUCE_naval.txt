@@ -1851,7 +1851,7 @@ technologies = {
 		xp_research_bonus = 1.50
 		research_cost = 1
 		start_year = 1950
-		dependencies = { Helicopter_1 = 1 }
+		# dependencies = { Helicopter_1 = 1 }
 		folder = {
 			name = VUCE_navalfolder
 			position = { x = 0 y = @1950 }
@@ -1877,7 +1877,7 @@ technologies = {
 		xp_research_bonus = 1.50
 		research_cost = 1
 		start_year = 1960
-		dependencies = { Helicopter_2 = 1 }
+		# dependencies = { Helicopter_2 = 1 }
 		folder = {
 			name = VUCE_navalfolder
 			position = { x = 0 y = @1960 }
@@ -1903,7 +1903,7 @@ technologies = {
 		xp_research_bonus = 1.50
 		research_cost = 1
 		start_year = 1960
-		dependencies = { Helicopter_3 = 1 }
+		# dependencies = { Helicopter_3 = 1 }
 		folder = {
 			name = VUCE_navalfolder
 			position = { x = 0 y = @1970 }
@@ -1929,7 +1929,7 @@ technologies = {
 		xp_research_bonus = 1.50
 		research_cost = 1
 		start_year = 1980
-		dependencies = { Helicopter_4 = 1 }
+		# dependencies = { Helicopter_4 = 1 }
 		folder = {
 			name = VUCE_navalfolder
 			position = { x = 0 y = @1980 }
@@ -1955,7 +1955,7 @@ technologies = {
 		xp_research_bonus = 1.50
 		research_cost = 1
 		start_year = 1960
-		dependencies = { Helicopter_5 = 1 }
+		# dependencies = { Helicopter_5 = 1 }
 		folder = {
 			name = VUCE_navalfolder
 			position = { x = 0 y = @1990 }

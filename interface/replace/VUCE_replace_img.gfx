@@ -9,4 +9,10 @@ spriteTypes = {
 		texturefile = "gfx/army_icons/naval_equipment_role_icons_selected.dds"
 		noOfFrames = 120
 	}
+	# 临时兼容性替代
+	spriteType = { 
+		name = "GFX_vuc_ship_hull_super_heavy_medium" 
+		texturefile = "gfx/interface/VUC/ship_hull_super_heavy.dds"
+	}
+	
 }

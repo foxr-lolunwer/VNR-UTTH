@@ -42,7 +42,7 @@ spriteTypes = {
 	spriteType = { name = "GFX_SMI_VUCE_guided_missile_destroyer_role" 				textureFile = "gfx/interface/VUCE_naval/ex_modules/VUCE_role_DDG.dds" }
 	spriteType = { name = "GFX_SMI_VUCE_guided_missile_frigate_role" 				textureFile = "gfx/interface/VUCE_naval/ex_modules/VUCE_role_FFG.dds" }
 	spriteType = { name = "GFX_SMI_VUCE_guided_missile_submarine_role" 				textureFile = "gfx/interface/VUCE_naval/ex_modules/VUCE_role_SSG.dds" }
-  # 火炮
+  # 火炮 USE UTTNH
 	spriteType = { name = "GFX_SMI_VUCE_coldwar_light_battery_year55" 				textureFile = "gfx/interface/modules/GM1.dds" } # UTTNH
 	spriteType = { name = "GFX_SMI_VUCE_coldwar_light_battery_year60" 				textureFile = "gfx/interface/modules/GM2.dds" } # UTTNH
 	spriteType = { name = "GFX_SMI_VUCE_coldwar_light_battery_year65" 				textureFile = "gfx/interface/modules/GM3.dds" } # UTTNH
@@ -60,7 +60,7 @@ spriteTypes = {
   # 装甲
 	spriteType = { name = "GFX_SMI_VUCE_bb_ex_armor" 								textureFile = "gfx/interface/VUCE_naval/ex_modules/VUCE_unknown_icon.dds" }
 	spriteType = { name = "GFX_SMI_VUCE_cg_ex_armor" 								textureFile = "gfx/interface/VUCE_naval/ex_modules/VUCE_unknown_icon.dds" }
-  # 潜艇指挥塔
+  # 潜艇指挥塔 USE UTTNH
   	spriteType = { name = "GFX_SMI_VUCE_sub_conning_tower_0"						textureFile = "gfx/interface/technologies/ICONS/SH50.dds" } # UTTNH
 	spriteType = { name = "GFX_SMI_VUCE_sub_conning_tower_1"						textureFile = "gfx/interface/technologies/ICONS/SH55.dds" } # UTTNH
 	spriteType = { name = "GFX_SMI_VUCE_sub_conning_tower_2"						textureFile = "gfx/interface/technologies/ICONS/SH60.dds" } # UTTNH
@@ -151,7 +151,7 @@ spriteTypes = {
   	spriteType = { name = "GFX_VUCE_coldwar_em_catapult_experimental_medium"		textureFile = "gfx/interface/VUCE_naval/ex_tech/VUCE_unknown_tech.dds" }
   	# spriteType = { name = "GFX_VUCE_coldwar_steam_catapult_improved_medium"		textureFile = "gfx/interface/VUCE_naval/ex_modules/VUCE_coldwar_steam_catapult.dds" }
   	# spriteType = { name = "GFX_VUCE_coldwar_em_catapult_experimental_medium"		textureFile = "gfx/interface/VUCE_naval/ex_modules/VUCE_coldwar_em_catapult_experimental.dds" }
-  # 火炮
+  # 火炮 USE UTTNH
 	spriteType = { name = "GFX_VUCE_coldwar_light_battery_year55_medium" 			textureFile = "gfx/interface/modules/GM1.dds" } # UTTNH
 	spriteType = { name = "GFX_VUCE_coldwar_light_battery_year60_medium" 			textureFile = "gfx/interface/modules/GM2.dds" } # UTTNH
 	spriteType = { name = "GFX_VUCE_coldwar_light_battery_year65_medium" 			textureFile = "gfx/interface/modules/GM3.dds" } # UTTNH
@@ -160,7 +160,7 @@ spriteTypes = {
 	spriteType = { name = "GFX_VUCE_coldwar_light_battery_year80_medium" 			textureFile = "gfx/interface/modules/GM1.dds" } # NULL
 	spriteType = { name = "GFX_VUCE_coldwar_light_battery_year85_medium" 			textureFile = "gfx/interface/modules/GM1.dds" } # NULL
 	spriteType = { name = "GFX_VUCE_coldwar_light_battery_year90_medium" 			textureFile = "gfx/interface/modules/GM1.dds" } # NULL
-  # 潜艇指挥塔
+  # 潜艇指挥塔 USE UTTNH
   	spriteType = { name = "GFX_VUCE_sub_conning_tower_0_medium"						textureFile = "gfx/interface/technologies/ICONS/SH50.dds" } # UTTNH
 	spriteType = { name = "GFX_VUCE_sub_conning_tower_1_medium"						textureFile = "gfx/interface/technologies/ICONS/SH55.dds" } # UTTNH
 	spriteType = { name = "GFX_VUCE_sub_conning_tower_2_medium"						textureFile = "gfx/interface/technologies/ICONS/SH60.dds" } # UTTNH
@@ -223,7 +223,7 @@ spriteTypes = {
 	# spriteType = { name = "GFX_VUCE_coldwar_landing_craft_2_medium" 				textureFile = "gfx/interface/VUCE_naval/ex_tech/VUCE_unknown_tech.dds" }
 	spriteType = { name = "GFX_VUCE_coldwar_landing_craft_2_medium"					textureFile = "gfx/interface/VUCE_naval/ex_hull_icon/equipment/VUCE_ship_hull_lha_1.dds" }
 	spriteType = { name = "GFX_VUCE_coldwar_landing_craft_3_medium" 				textureFile = "gfx/interface/VUCE_naval/ex_tech/VUCE_unknown_tech.dds" }
-  # 船体科技
+  # 船体科技 USE UTTNH
 	spriteType = { name = "GFX_VUCE_ship_hull_heavy_5_medium"						textureFile = "gfx/interface/technologies/GEN/NAVAL/BB5.dds" }
 	spriteType = { name = "GFX_USA_VUCE_ship_hull_heavy_5_medium"					textureFile = "gfx/interface/technologies/USA/NAVAL/BB4.dds" }
 	spriteType = { name = "GFX_VUCE_ship_hull_heavy_6_medium"						textureFile = "gfx/interface/technologies/USA/NAVAL/BB6.dds" }

@@ -1,0 +1,4 @@
+VNR使用png图像。但是HOI4在加载模组时dds优先
+原位置gfx/interface/technologies/navy_techtree/ship_hull_super_heavy.png
+转为png：
+ship_hull_super_heavy.dds

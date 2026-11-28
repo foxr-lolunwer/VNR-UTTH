@@ -4,13 +4,13 @@ from pathlib import Path
 import pathspec
 
 MOD_TEXT = '''\
-version="Neo 1.8.4"
+version="Neo 1.9.2-vnr-3.6-uttnh-1-hoi4-1.20.x"
 tags={
 	"Fixes"
 }
 dependencies={
-	"UTTNH_2.0"
-	"Ultimate Tech Tree : New Horizon CN | UTTNH_2.0 CN Translation (ver.FL)"
+    "Ultimate Tech Tree: New Horizons 3.0"
+    "UTTNH_3.0"
 	"原版海军重置"
 	"Vanilla Navy Rework"
 	"KR海军重置"
@@ -21,7 +21,7 @@ dependencies={
 	"Kaiserreich(CN.Ver)"
 }
 name="VNR + UTTNH Compatch | 原版海军重置+UTTNH兼容包"
-supported_version="1.19.*"
+supported_version="1.20.*"
 remote_file_id="3164741523"
 '''
 
@@ -84,4 +84,4 @@ def sync_with_ignore_mechanism(descriptor_mod_text, ignore_file=".myignore", des
 
 if __name__ == "__main__":
     # 你可以在这里修改规则文件名和目标位置
-    sync_with_ignore_mechanism(MOD_TEXT, "release.ignore", "../A VNR+UTTH")
+    sync_with_ignore_mechanism(MOD_TEXT, "release.ignore", "../A VNR+UTTNHFE")

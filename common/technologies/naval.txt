@@ -1,5 +1,5 @@
 technologies = {
-	# HOI4男人大炮DLC已并入本体游戏
+	# HOI4男人大炮DLC舰船设计已并入本体游戏
 	early_destroyer = { }
 	basic_destroyer = { }
 	improved_destroyer = { }

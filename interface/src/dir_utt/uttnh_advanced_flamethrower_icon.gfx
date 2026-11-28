@@ -1,0 +1,7 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_EMI_advanced_flamethrower"
+		textureFile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_flamethrower_2.dds"
+		legacy_lazy_load = no
+	}
+}

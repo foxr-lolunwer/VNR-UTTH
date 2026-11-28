@@ -160,41 +160,28 @@ technology_folders = {
 				has_dlc = "No Step Back"
 			}
 		}
+					  
 	}
 	nsb_armour_folder = {
 		ledger = army
 		available = {
 			has_dlc = "No Step Back"
 		}
+			   
 	}
 	artillery_folder = {
 		ledger = army
 	}
-	air_techs_folder = {
+	naval_folder = {
 		available = {
-			NOT = { has_dlc = "By Blood Alone" }
+			not = { has_dlc = "Man the Guns" }
 		}
-		ledger = air
-	}
-	air_bomber_techs_folder = {
-		available = {
-			NOT = { has_dlc = "By Blood Alone" }
-		}
-		ledger = air
-	}
-	bba_air_special_techs_folder = {
-		available = {
-			has_dlc = "By Blood Alone"
-		}
-		ledger = air
-	}
-	bba_air_techs_folder = {
-		available = {
-			has_dlc = "By Blood Alone"
-		}
-		ledger = air
+		ledger = navy
 	}
 	mtgnavalfolder = {
+		available = {
+			has_dlc = "Man the Guns"
+		}
 		ledger = navy
 	}
 	################
@@ -208,25 +195,40 @@ technology_folders = {
 		}
 		ledger = navy
 	}
-
-	industry_folder = {
-		ledger = civilian
+	air_techs_folder = {
+			   
+		available = { NOT = { has_dlc = "By Blood Alone" } }
+   
+		ledger = air
 	}
-	special_forces_doctrine_folder = {
+	bba_air_techs_folder = {
 		available = {
-			OR = {
-				has_dlc = "Arms Against Tyranny"
-				has_dlc = "No Compromise, No Surrender"
-			}
+			has_dlc = "By Blood Alone"
 		}
-		ledger = hidden #For now
-		doctrine = yes
+		ledger = air
+	}
+	air_bomber_techs_folder = {
+		available = {
+			not = { has_dlc = "By Blood Alone" }
+		}
+		ledger = air
+	}
+	bba_air_special_techs_folder = {
+		available = {
+			has_dlc = "By Blood Alone"
+		}
+		ledger = air
 	}
 	electronics_folder = {
 		ledger = civilian
 	}
-
-	################ 保证HOI4后端跳转
+	industry_folder = {
+		ledger = civilian
+	}
+	missile_folder = {
+		available = { uttnh_experimental_missiles_enabled = yes }
+		ledger = air
+	}
 	land_doctrine_folder = {
 		ledger = army
 		doctrine = yes
@@ -239,5 +241,16 @@ technology_folders = {
 		ledger = air
 		doctrine = yes
 	}
+	special_forces_doctrine_folder = {
+		available = {
+                        OR = {
+                                has_dlc = "Arms Against Tyranny"
+                                has_dlc = "No Compromise, No Surrender"
+                        }
+		}
+		ledger = hidden #For now
+		doctrine = yes
+	}
 }
 
+ 

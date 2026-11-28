@@ -1,0 +1,4 @@
+spriteTypes = {
+    spriteType = { name = "GFX_night_vision6_medium" texturefile = "gfx/interface/technologies/night_vision6.dds" }
+    spriteType = { name = "GFX_night_vision7_medium" texturefile = "gfx/interface/technologies/night_vision7.dds" }
+}

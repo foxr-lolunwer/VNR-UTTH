@@ -1,0 +1,6 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_uttnh_m41_equipment_icon"
+        texturefile = "gfx/interface/equipmentdesigner/tanks/uttnh_m41_icon.dds"
+    }
+}

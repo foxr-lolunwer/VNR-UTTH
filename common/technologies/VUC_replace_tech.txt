@@ -1,5 +1,6 @@
 technologies = {
-	@anti_air = -7
+	@anti_air_branch = -7
+	@artillery_Tier4_2 = 14
 	antiair6 = {
 		enable_equipments = {
 			anti_air_equipment_4
@@ -18,7 +19,7 @@ technologies = {
 		start_year = 1950
 		folder = {
 			name = artillery_folder
-			position = { x = @anti_air y = 14 }
+			position = { x = -7 y = 14 }
 		}
 		ai_will_do = {
 			factor = 1
@@ -43,8 +44,10 @@ technologies = {
 		}
 		special_project_specialization = { specialization_land specialization_air }
 	}
-	@radar = -1
-	@firecontrol = 4
+	@eme_radar_branch = 0
+	@eme_firecontrol_branch = 6
+	@Tier4_2 = 14
+	@Tier6_1 = 20
 	over_the_horizon_radar = {
 		is_special_project_tech = yes
 		# radar boost in air/sea combat depends on radar level
@@ -67,9 +70,9 @@ technologies = {
 		special_project_specialization = { specialization_air specialization_nuclear }
 		research_cost = 2.5
 		start_year = 1955
-		folder = {
-			name = electronics_folder
-			position = { x = @radar y = 20 }
+		folder = { 
+			name = electronics_folder 
+			position = { x = @eme_radar_branch y = @Tier4_2 }
 		}
 		ai_will_do = {
 			factor = 1
@@ -102,7 +105,7 @@ technologies = {
 		research_cost = 1
 		folder = {
 			name = electronics_folder
-			position = { x = @firecontrol y = 22 }
+			position = { x = @eme_firecontrol_branch y = @Tier4_2 }
 		}
 		ai_will_do = {
 			factor = 0.75
@@ -133,7 +136,7 @@ technologies = {
 		research_cost = 1
 		folder = {
 			name = electronics_folder
-			position = { x = @firecontrol y = 34 }
+			position = { x = @eme_firecontrol_branch y = @Tier6_1 }
 		}
 		ai_will_do = {
 			factor = 0.75

@@ -137,7 +137,7 @@ spriteTypes = {
 	}
 	SpriteType = {
 		name = "GFX_antiair10_medium"
-		texturefile = "gfx/interface/technologies/USA/LAND/AA8.dds"
+		texturefile = "gfx/interface/technologies/GEN/LAND/AA8.dds"
 	}
 #TURKEY
 	SpriteType = {
@@ -3184,7 +3184,7 @@ spriteTypes = {
 	}
 	SpriteType = {
 		name = "GFX_USA_antiair10_medium"
-		texturefile = "gfx/interface/technologies/USA/LAND/AA8.dds"
+		texturefile = "gfx/interface/technologies/GEN/LAND/AA8.dds"
 	}	
 	SpriteType = {
 		name = "GFX_USA_interwar_antiair_medium"

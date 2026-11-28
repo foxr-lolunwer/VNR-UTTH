@@ -1,0 +1,10 @@
+spriteTypes = {
+ spriteType = { name = "GFX_ger_e10_light_tank_grey_equipment_icon" texturefile = "gfx/interface/equipmentdesigner/tanks/ger_e10_light_tank_grey_icon.dds" }
+ spriteType = { name = "GFX_ger_e10_tank_destroyer_grey_equipment_icon" texturefile = "gfx/interface/equipmentdesigner/tanks/ger_e10_tank_destroyer_grey_icon.dds" }
+ spriteType = { name = "GFX_ger_e10_self_propelled_gun_grey_equipment_icon" texturefile = "gfx/interface/equipmentdesigner/tanks/ger_e10_self_propelled_gun_grey_icon.dds" }
+ spriteType = { name = "GFX_ger_e10_anti_aircraft_grey_equipment_icon" texturefile = "gfx/interface/equipmentdesigner/tanks/ger_e10_anti_aircraft_grey_icon.dds" }
+ spriteType = { name = "GFX_ger_e10_light_tank_camouflage_equipment_icon" texturefile = "gfx/interface/equipmentdesigner/tanks/ger_e10_light_tank_camouflage_icon.dds" }
+ spriteType = { name = "GFX_ger_e10_tank_destroyer_camouflage_equipment_icon" texturefile = "gfx/interface/equipmentdesigner/tanks/ger_e10_tank_destroyer_camouflage_icon.dds" }
+ spriteType = { name = "GFX_ger_e10_self_propelled_gun_camouflage_equipment_icon" texturefile = "gfx/interface/equipmentdesigner/tanks/ger_e10_self_propelled_gun_camouflage_icon.dds" }
+ spriteType = { name = "GFX_ger_e10_anti_aircraft_camouflage_equipment_icon" texturefile = "gfx/interface/equipmentdesigner/tanks/ger_e10_anti_aircraft_camouflage_icon.dds" }
+}

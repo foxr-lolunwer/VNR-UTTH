@@ -1,0 +1,12 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_EMI_plane_special_module_countermeasures"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/RWR.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_plane_special_module_drag_chute"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/CH1.dds"
+		legacy_lazy_load = no
+	}
+}

@@ -38,6 +38,7 @@ technologies = {
 			ship_secondaries_1_light
 			ship_civilian_light_battery_1
 			ship_anti_air_1_h
+			ship_anti_air_1
 
 			# ship_ap_shell_1
 			# ship_ap_shell_2
@@ -115,6 +116,7 @@ technologies = {
 			ship_heavy_battery_1_quad
 			ship_heavy_battery_big_1_quad
 			ship_heavy_battery_small_1_quad
+			ship_secondaries_1_big
 
 			ship_light_weight_shell
 		}
@@ -177,6 +179,7 @@ technologies = {
 			dp_ship_secondaries_1_bb
 			ship_secondaries_2_light
 			ship_anti_air_2_h
+			ship_anti_air_2
 
 			ship_light_medium_battery_2
 			ship_light_medium_battery_2_double
@@ -301,6 +304,7 @@ technologies = {
 			ship_light_battery_3
 			ship_light_battery_3_double
 			ship_anti_air_3_h
+			ship_anti_air_3
 
 			ship_light_medium_battery_3
 			ship_light_medium_battery_3_double
@@ -410,12 +414,13 @@ technologies = {
 
 		research_cost = 0.25
 
-		start_year = 1944
+		start_year = 1943
 
 		enable_equipment_modules = {
 			ship_light_battery_4
 			ship_light_battery_4_double
 			ship_anti_air_4_h
+			ship_anti_air_4
 			ship_light_medium_battery_4
 			ship_light_medium_battery_4_double
 			ship_light_medium_battery_4_single
@@ -478,6 +483,12 @@ technologies = {
 			ship_medium_battery_2
 			ship_medium_battery_2_double
 			ship_medium_battery_2_single
+			ship_heavy_battery_tiny_2
+			ship_heavy_battery_tiny_2_triple
+			ship_heavy_battery_tiny_2_quad
+			ship_heavy_battery_small_2
+			ship_heavy_battery_small_2_triple
+			ship_heavy_battery_small_2_quad
 			ship_medium_heavy_battery_1
 			ship_medium_heavy_battery_1_double
 
@@ -574,7 +585,7 @@ technologies = {
 
 		research_cost = 0.75
 
-		start_year = 1944
+		start_year = 1943
 
 		enable_equipment_modules = {
 			ship_heavy_battery_4
@@ -785,7 +796,7 @@ technologies = {
 			}
 		}
 
-		special_project_specialization = { specialization_naval }
+		special_project_specialization = { specialization_naval specialization_air }
 		categories = {
 			naval_equipment
 			ship_modules_tech
@@ -834,7 +845,7 @@ technologies = {
 			}
 		}
 
-		special_project_specialization = { specialization_naval }
+		special_project_specialization = { specialization_naval specialization_air }
 		categories = {
 			naval_equipment
 			ship_modules_tech
@@ -847,7 +858,7 @@ technologies = {
 
 		research_cost = 0.3
 
-		start_year = 1944
+		start_year = 1943
 
 		enable_equipment_modules = {
 			dp_ship_medium_1
@@ -884,7 +895,7 @@ technologies = {
 			}
 		}
 
-		special_project_specialization = { specialization_naval }
+		special_project_specialization = { specialization_naval specialization_air }
 		categories = {
 			naval_equipment
 			ship_modules_tech
@@ -959,6 +970,7 @@ technologies = {
 	experimental_super_heavy_battery = {
 
 		research_cost = 2
+		is_special_project_tech = yes
 
 		start_year = 1928
 
@@ -997,6 +1009,7 @@ technologies = {
 
 	improved_super_heavy_battery = {
 		research_cost = 1.5
+		is_special_project_tech = yes
 
 		start_year = 1941
 
@@ -1103,7 +1116,7 @@ technologies = {
 			}
 		}
 
-		special_project_specialization = { specialization_naval }
+		special_project_specialization = { specialization_naval specialization_air }
 		categories = {
 			naval_equipment
 			ship_modules_tech
@@ -1149,7 +1162,7 @@ technologies = {
 			}
 		}
 
-		special_project_specialization = { specialization_naval }
+		special_project_specialization = { specialization_naval specialization_air }
 		categories = {
 			naval_equipment
 			ship_modules_tech
@@ -1162,10 +1175,18 @@ technologies = {
 	}
 
 	naval_radio_guiding_system = {
-		dependencies = {
-			radio_detection = 1
-			improved_computing_machine = 1
+		allow = {
+	 		ROOT = {
+				is_special_project_completed = sp:sp_air_radar
+			}
 		}
+		on_research_complete = {
+			add_breakthrough_points = {
+				specialization = specialization_air
+				value = 1
+		}
+		}
+		is_special_project_tech = yes
 		path = {
 			leads_to_tech = ship_to_ship_missile
 			research_cost_coeff = 1
@@ -1190,7 +1211,7 @@ technologies = {
 				has_navy_size = { size > 100 }
 			}
 		}
-		special_project_specialization = { specialization_naval }
+		special_project_specialization = { specialization_naval specialization_air }
 		categories = {
 			naval_equipment
 			electronics
@@ -1229,9 +1250,10 @@ technologies = {
 			ship_missile_1
 			ship_cruise_missile_1
 			ship_missile_aa_1
+			ship_carrier_missile_aa_1
 		}
 
-		special_project_specialization = { specialization_naval }
+		special_project_specialization = { specialization_naval specialization_air }
 		categories = {
 			rocketry
 			naval_equipment
@@ -1240,6 +1262,12 @@ technologies = {
 	}
 
 	advanced_missile_system = {
+		allow = {
+			ROOT = {
+				is_special_project_completed = sp:sp_rockets_ballistic_missile
+			}
+		}
+		is_special_project_tech = yes
 		on_research_complete = {
 			custom_effect_tooltip = ca_tech_9_tt
 		}
@@ -1267,9 +1295,10 @@ technologies = {
 		enable_equipment_modules = {
 			ship_missile_2
 			ship_missile_aa_2
+			ship_carrier_missile_aa_2
 		}
 
-		special_project_specialization = { specialization_naval }
+		special_project_specialization = { specialization_naval specialization_air }
 		categories = {
 			rocketry
 			naval_equipment
@@ -1491,7 +1520,7 @@ technologies = {
 
 		folder = {
 			name = mtgnavalsupportfolder
-			position = { x = 2 y = 20 }
+			position = { x = 2 y = 21 }
 		}
 		path = {
 			leads_to_tech = wake_homing_torpedo
@@ -1528,7 +1557,7 @@ technologies = {
 		xp_research_type = navy
 		xp_boost_cost = 20
 		xp_research_bonus = 1.50
-		research_cost = 1
+		research_cost = 0.75
 
 		start_year = 1951
 		destroyer = {
@@ -1677,7 +1706,7 @@ technologies = {
 		xp_research_bonus = 1.50
 		research_cost = 0.5
 
-		start_year = 1943
+		start_year = 1942
 		dependencies = {
 			radio_detection = 1
 		}
@@ -1748,6 +1777,10 @@ technologies = {
 		on_research_complete = {
 			custom_effect_tooltip = dd_tech_13_tt
 			custom_effect_tooltip = torpedo_advice_tt
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				set_technology = { air_torpedoe_1 = 1 }
+			}
 		}
 
 		enable_equipment_modules = {
@@ -1783,7 +1816,7 @@ technologies = {
 
 		research_cost = 0.5
 
-		start_year = 1940
+		start_year = 1939
 
 		path = {
 			leads_to_tech = modern_ship_torpedo_launcher
@@ -1793,6 +1826,10 @@ technologies = {
 		on_research_complete = {
 			custom_effect_tooltip = dd_tech_6_tt
 			custom_effect_tooltip = torpedo_advice_tt
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				set_technology = { air_torpedoe_2 = 1 }
+			}
 		}
 
 		enable_equipment_modules = {
@@ -1829,7 +1866,7 @@ technologies = {
 
 		research_cost = 0.75
 
-		start_year = 1944
+		start_year = 1943
 
 		enable_equipment_modules = {
 			ship_torpedo_4
@@ -1840,6 +1877,10 @@ technologies = {
 		on_research_complete = {
 			custom_effect_tooltip = dd_tech_6_tt
 			custom_effect_tooltip = torpedo_advice_tt
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				set_technology = { air_torpedoe_3 = 1 }
+			}
 		}
 
 		path = {
@@ -1912,7 +1953,7 @@ technologies = {
 
 	basic_naval_mines = {
 
-		research_cost = 0.5
+		research_cost = 0.25
 
 		start_year = 1922
 
@@ -1950,7 +1991,7 @@ technologies = {
 
 	improved_naval_mines = {
 
-		research_cost = 0.5
+		research_cost = 0.25
 
 		start_year = 1936
 
@@ -2469,7 +2510,7 @@ technologies = {
 		ai_will_do = {
 			factor = 1
 		}
-		special_project_specialization = { specialization_naval }
+		special_project_specialization = { specialization_naval specialization_air }
 		categories = {
 			naval_equipment
 			tp_tech
@@ -2478,7 +2519,7 @@ technologies = {
 
 	# naval integrated support tech tree
 	naval_combat_support = {
-		research_cost = 0.5
+		research_cost = 0.25
 		start_year = 1914
 		force_use_small_tech_layout = yes
 		show_equipment_icon = yes
@@ -2632,7 +2673,7 @@ technologies = {
 		}
 	}
 	port_construction_corps = {
-		research_cost = 0.6
+		research_cost = 0.35
 		start_year = 1938
 
 		path = {
@@ -2657,7 +2698,7 @@ technologies = {
 		}
 	}
 	integrated_shipyard_complex = {
-		research_cost = 1.25
+		research_cost = 1
 		start_year = 1942
 
 		ai_will_do = {
@@ -2985,7 +3026,7 @@ technologies = {
 				}
 			}
 			hidden_effect = {
-				complete_special_project = sp:sp_naval_support_ship
+				complete_special_project = sp:sp_naval_support_ships
 			}
 		}
 		enable_equipments = {
@@ -3102,7 +3143,7 @@ technologies = {
 		}
 	}
 	surgery_at_sea = {
-		research_cost = 0.5
+		research_cost = 0.3
 		start_year = 1932
 
 		ai_will_do = {
@@ -3130,7 +3171,7 @@ technologies = {
 		}
 	}
 	medical_supply_at_sea = {
-		research_cost = 0.55
+		research_cost = 0.35
 		start_year = 1939
 		ai_will_do = {
 			factor = 0
@@ -3148,7 +3189,7 @@ technologies = {
 		}
 	}
 	joint_sea_hospital = {
-		research_cost = 0.75
+		research_cost = 0.5
 		start_year = 1943
 
 		ai_will_do = {

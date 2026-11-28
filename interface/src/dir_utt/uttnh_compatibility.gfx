@@ -1,0 +1,7 @@
+# Current 1.19.3 project-reward sprite omitted by the upstream full-file override.
+spriteTypes = {
+    SpriteType = {
+        name = "GFX_sp_advance_sabot_shells_medium"
+        texturefile = "gfx/interface/technologies/sp_advance_sabot_shell.dds"
+    }
+}

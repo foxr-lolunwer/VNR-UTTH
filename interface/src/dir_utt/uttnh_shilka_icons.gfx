@@ -1,0 +1,6 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_uttnh_shilka_equipment_icon"
+        texturefile = "gfx/interface/equipmentdesigner/tanks/uttnh_shilka_icon.dds"
+    }
+}

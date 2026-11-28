@@ -1,0 +1,6 @@
+spriteTypes = {
+ spriteType = {
+  name = "GFX_ger_lowe_equipment_icon"
+  texturefile = "gfx/interface/equipmentdesigner/tanks/ger_lowe_icon.dds"
+ }
+}

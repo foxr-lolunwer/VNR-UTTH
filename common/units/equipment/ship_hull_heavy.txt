@@ -99,9 +99,12 @@ equipments = {
 					ship_heavy_battery_triple
 					ship_heavy_battery_quad
 					ship_anti_air
+					ship_anti_air_heavy
 					ship_secondaries
 					ship_dp_secondaries_bb
 					ship_airplane_launcher
+					ship_extra_fuel_tank
+					ship_heavy_boiler
 				}
 			}
 			mid_2_custom_slot = mid_1_custom_slot
@@ -187,7 +190,7 @@ equipments = {
 		armor_value = 0
 
 
-		surface_detection = 20
+		surface_detection = 18
 		sub_detection = 1
 		surface_visibility = 36
 		naval_speed = 30
@@ -228,7 +231,7 @@ equipments = {
 			}
 			fixed_ship_anti_air_slot = {
 				required = no
-				allowed_module_categories = { ship_anti_air }
+				allowed_module_categories = { ship_anti_air ship_anti_air_heavy }
 			}
 			fixed_ship_fire_control_system_slot = {
 				required = no
@@ -277,9 +280,12 @@ equipments = {
 				allowed_module_categories = {
 					ship_torpedo
 					ship_anti_air
+					ship_anti_air_heavy
 					ship_secondaries
 					ship_dp_secondaries_bb
 					ship_airplane_launcher
+					ship_extra_fuel_tank
+					ship_heavy_boiler
 				}
 			}
 			rear_1_custom_slot = {
@@ -306,6 +312,7 @@ equipments = {
 		reliability = 0.5
 		build_cost_ic = 2000
 		surface_visibility = 45
+		surface_detection = 12
 		resources = {
 			steel = 2
 		}
@@ -330,7 +337,7 @@ equipments = {
 			}
 			fixed_ship_anti_air_slot = {
 				required = no
-				allowed_module_categories = { ship_anti_air }
+				allowed_module_categories = { ship_anti_air ship_anti_air_heavy }
 			}
 			fixed_ship_fire_control_system_slot = {
 				required = no
@@ -402,9 +409,12 @@ equipments = {
 					ship_heavy_battery_triple
 					ship_heavy_battery_quad
 					ship_anti_air
+					ship_anti_air_heavy
 					ship_secondaries
 					ship_dp_secondaries_bb
 					ship_airplane_launcher
+					ship_extra_fuel_tank
+					ship_heavy_boiler
 				}
 			}
 			mid_2_custom_slot = mid_1_custom_slot
@@ -449,8 +459,14 @@ equipments = {
 		naval_speed = 27
 		fuel_consumption = 63
 		surface_visibility = 38
+		surface_detection = 16
 		build_cost_ic = 2000
 		naval_dominance_factor = 180
+
+		module_count_limit = {
+			category = ship_heavy_boiler
+			count < 2
+		}
 	}
 
 	vnr_ship_hull_heavy_2 = {
@@ -485,9 +501,14 @@ equipments = {
 		naval_speed = 27.5
 		fuel_consumption = 67
 		surface_visibility = 37
+		surface_detection = 18
 		build_cost_ic = 2300
 		manpower = 1400
 		naval_dominance_factor = 210
+		module_count_limit = {
+			category = ship_heavy_boiler
+			count < 2
+		}
 	}
 
 	vnr_ship_hull_heavy_3 = {
@@ -514,10 +535,15 @@ equipments = {
 		fuel_consumption = 67
 		naval_speed = 32
 		surface_visibility = 36
+		surface_detection = 20
 		build_cost_ic = 2500
 
 		manpower = 1600
 		naval_dominance_factor = 240
+		module_count_limit = {
+			category = ship_heavy_boiler
+			count < 3
+		}
 	}
 
 	vnr_ship_hull_heavy_4 = {
@@ -534,7 +560,7 @@ equipments = {
 
 		default_modules = {
 			fixed_ship_engine_slot = heavy_ship_engine_4
-			fixed_ship_radar_slot = ship_mast_1
+			fixed_ship_radar_slot = empty
 			front_1_custom_slot = empty
 			rear_1_custom_slot = empty
 		}
@@ -544,6 +570,7 @@ equipments = {
 		reliability = 0.95
 		fuel_consumption = 67
 		surface_visibility = 35
+		surface_detection = 22
 		build_cost_ic = 2800
 		resources = {
 			steel = 3
@@ -551,6 +578,10 @@ equipments = {
 
 		manpower = 1800
 		naval_dominance_factor = 270
+		module_count_limit = {
+			category = ship_heavy_boiler
+			count < 3
+		}
 	}
 
 	vnr_ship_hull_heavy_5 = {
@@ -570,7 +601,7 @@ equipments = {
 			}
 			fixed_ship_anti_air_slot = {
 				required = no
-				allowed_module_categories = { ship_anti_air ship_missile_aa ship_sam_missile_battery ship_ciws } # VUC
+				allowed_module_categories = { ship_anti_air ship_anti_air_heavy ship_missile_aa ship_sam_missile_battery ship_ciws } # VUC
 			}
 			fixed_ship_fire_control_system_slot = inherit
 			fixed_ship_radar_slot = inherit
@@ -618,11 +649,14 @@ equipments = {
 					ship_heavy_battery_triple
 					ship_heavy_battery_quad
 					ship_anti_air
+					ship_anti_air_heavy
 					ship_secondaries
 					ship_dp_secondaries_bb
 					ship_airplane_launcher
 					ship_missile
 					ship_missile_aa
+					ship_extra_fuel_tank
+					ship_heavy_boiler
 					 # VUC
 					ship_sam_missile_battery
 					ship_ciws
@@ -656,16 +690,17 @@ equipments = {
 
 		default_modules = {
 			fixed_ship_engine_slot = heavy_ship_engine_5
-			fixed_ship_radar_slot = ship_mast_1
+			fixed_ship_radar_slot = empty
 			front_1_custom_slot = empty
 			rear_1_custom_slot = empty
 		}
 		naval_range = 7500
 
-		max_strength = 265
+		max_strength = 260
 		naval_speed = 31.5
 		fuel_consumption = 67
 		surface_visibility = 34
+		surface_detection = 24
 		reliability = 1.05
 		build_cost_ic = 3100
 		resources = {
@@ -674,6 +709,10 @@ equipments = {
 
 		manpower = 2000
 		naval_dominance_factor = 300
+		module_count_limit = {
+			category = ship_heavy_boiler
+			count < 4
+		}
 	}
 
 	vnr_ship_hull_super_heavy_1 = {
@@ -693,7 +732,7 @@ equipments = {
 			}
 			fixed_ship_anti_air_slot = {
 				required = no
-				allowed_module_categories = { ship_anti_air ship_missile_aa ship_sam_missile_battery ship_ciws } # VUC
+				allowed_module_categories = { ship_anti_air ship_anti_air_heavy ship_missile_aa ship_sam_missile_battery ship_ciws } # VUC
 			}
 			fixed_ship_fire_control_system_slot = {
 				required = yes
@@ -753,6 +792,7 @@ equipments = {
 				required = no
 				allowed_module_categories = {
 					ship_anti_air
+					ship_anti_air_heavy
 					ship_secondaries
 					ship_dp_secondaries_bb
 					ship_heavy_battery
@@ -763,6 +803,8 @@ equipments = {
 					ship_super_heavy_battery_quad
 					ship_missile
 					ship_missile_aa
+					ship_extra_fuel_tank
+					ship_heavy_boiler
 					# VUC
 					ship_sam_missile_battery
 					ship_ciws
@@ -804,16 +846,21 @@ equipments = {
 		}
 		naval_range = 4500
 		naval_speed = 27
-		max_strength = 265
+		max_strength = 260
 		fuel_consumption = 95
 		reliability = 0.9
 		surface_visibility = 46
+		surface_detection = 21
 		build_cost_ic = 3500
 		resources = {
 			steel = 3
 		}
 		manpower = 2400
 		naval_dominance_factor = 270
+		module_count_limit = {
+			category = ship_heavy_boiler
+			count < 3
+		}
 	}
 
 	vnr_ship_hull_arsenal_ship = {
@@ -831,7 +878,7 @@ equipments = {
 			}
 			fixed_ship_anti_air_slot = {
 				required = no
-				allowed_module_categories = { ship_anti_air ship_missile_aa ship_sam_missile_battery ship_ciws } # VUC
+				allowed_module_categories = { ship_anti_air ship_anti_air_heavy ship_missile_aa ship_sam_missile_battery ship_ciws } # VUC
 			}
 			fixed_ship_fire_control_system_slot = inherit
 			fixed_ship_radar_slot = inherit
@@ -876,11 +923,13 @@ equipments = {
 					ship_heavy_battery_triple
 					ship_heavy_battery_quad
 					ship_anti_air
+					ship_anti_air_heavy
 					ship_secondaries
 					ship_dp_secondaries_bb
 					ship_airplane_launcher
 					ship_missile
 					ship_missile_aa
+					ship_extra_fuel_tank
 					# VUC
 					ship_sam_missile_battery
 					ship_ciws
@@ -911,7 +960,7 @@ equipments = {
 
 		default_modules = {
 			fixed_ship_engine_slot = heavy_ship_engine_5
-			fixed_ship_radar_slot = ship_mast_1
+			fixed_ship_radar_slot = empty
 			front_1_custom_slot = empty
 			rear_1_custom_slot = empty
 		}
@@ -921,6 +970,7 @@ equipments = {
 		naval_speed = 32
 		fuel_consumption = 70
 		surface_visibility = 33
+		surface_detection = 24
 		reliability = 1.25
 		build_cost_ic = 3200
 		resources = {
@@ -954,8 +1004,13 @@ equipments = {
 			module = ship_decoy_launcher
 			count < 2
 		}
+		module_count_limit = {
+			category = ship_rocket
+			count < 2
+		}
 		naval_dominance_factor = 300
 	}
+
 ####################################################################
 # __    __   ________   ________   __    __
 # ) )  ( (  (___  ___) (___  ___) (  \  /  )
@@ -1052,6 +1107,7 @@ equipments = {
 					VUCE_ship_torpedo
 					ship_ciws
 					ship_sam_missile_battery
+					ship_extra_fuel_tank
 				}
 			}
 			mid_2_custom_slot = mid_1_custom_slot

@@ -4324,7 +4324,7 @@ spriteTypes = {
 	}
 	SpriteType = {
 		name = "GFX_GER_cw_heavy_tank_chassis_medium"
-		texturefile = "gfx/interface/technologies/GER/ger_heavy_tank_chassis_01.dds"
+		texturefile = "gfx/interface/technologies/GER/e75_chassis.dds"
 	}
 	SpriteType = {
 		name = "GFX_GER_cw_heavy_tank_chassis_1_medium"
@@ -4457,7 +4457,7 @@ spriteTypes = {
 	}
 	SpriteType = {
 		name = "GFX_GER_main_battle_tank_chassis_medium"
-		texturefile = "gfx/interface/technologies/GER/ger_main_battle_tank.dds"
+		texturefile = "gfx/interface/technologies/GER/e50_chassis.dds"
 	}
 	SpriteType = {
 		name = "GFX_GER_basic_heavy_tank_chassis_medium"
@@ -4856,30 +4856,6 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/USA/gen_heavy_tank_chassis_3.dds"
 	}
 	SpriteType = {
-		name = "GFX_USA_modern_light_tank_1_medium"
-		texturefile = "gfx/interface/technologies/USA/modern_light_tank_chassis_1.dds"
-	}
-	SpriteType = {
-		name = "GFX_USA_modern_light_tank_2_medium"
-		texturefile = "gfx/interface/technologies/USA/modern_light_tank_chassis_2.dds"
-	}
-	SpriteType = {
-		name = "GFX_USA_modern_light_tank_3_medium"
-		texturefile = "gfx/interface/technologies/USA/modern_light_tank_chassis_3.dds"
-	}
-	SpriteType = {
-		name = "GFX_USA_modern_light_tank_4_medium"
-		texturefile = "gfx/interface/technologies/USA/modern_light_tank_chassis_4.dds"
-	}
-	SpriteType = {
-		name = "GFX_USA_modern_light_tank_5_medium"
-		texturefile = "gfx/interface/technologies/USA/modern_light_tank_chassis_5.dds"
-	}
-	SpriteType = {
-		name = "GFX_USA_modern_light_tank_6_medium"
-		texturefile = "gfx/interface/technologies/USA/modern_light_tank_chassis_6.dds"
-	}
-	SpriteType = {
 		name = "GFX_USA_main_battle_tank_chassis_1_medium"
 		texturefile = "gfx/interface/technologies/USA/mbt_tank_chassis_1.dds"
 	}
@@ -5160,27 +5136,82 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_USA_advanced_light_tank_medium"
 		texturefile = "gfx/interface/technologies/USA_adv_light_tank.dds"
-	}	
+	}
+
+	SpriteType = {
+		name = "GFX_USA_modern_light_tank_1_medium"
+		texturefile = "gfx/interface/technologies/USA/modern_light_tank_chassis_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_modern_light_tank_2_medium"
+		texturefile = "gfx/interface/technologies/USA/modern_light_tank_chassis_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_modern_light_tank_3_medium"
+		texturefile = "gfx/interface/technologies/USA/modern_light_tank_chassis_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_modern_light_tank_4_medium"
+		texturefile = "gfx/interface/technologies/USA/modern_light_tank_chassis_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_modern_light_tank_5_medium"
+		texturefile = "gfx/interface/technologies/USA/modern_light_tank_chassis_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_modern_light_tank_6_medium"
+		texturefile = "gfx/interface/technologies/USA/modern_light_tank_chassis_6.dds"
+	}
 	
 	SpriteType = {
 		name = "GFX_USA_basic_medium_tank_medium"
-		texturefile = "gfx/interface/technologies/USA_basic_main_tank.dds"
+		texturefile = "gfx/interface/technologies/USA/LAND/MT1.dds"
 	}	
 	
 	SpriteType = {
 		name = "GFX_USA_improved_medium_tank_medium"
-		texturefile = "gfx/interface/technologies/USA_imp_main_tank.dds"
+		texturefile = "gfx/interface/technologies/USA/LAND/MT2.dds"
 	}
 
 	SpriteType = {
 		name = "GFX_USA_advanced_medium_tank_medium"
-		texturefile = "gfx/interface/technologies/USA_adv_main_tank.dds"
+		texturefile = "gfx/interface/technologies/USA/LAND/MT3.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_USA_late_medium_tank_medium"
+		texturefile = "gfx/interface/technologies/USA/LAND/MT4.dds"
 	}
 
 	SpriteType = {
 		name = "GFX_USA_main_battle_tank_medium"
 		texturefile = "gfx/interface/technologies/USA_main_battle_tank.dds"
-	}	
+	}
+
+	SpriteType = {
+		name = "GFX_USA_main_battle_tank2_medium"
+		texturefile = "gfx/interface/technologies/USA/LAND/MBT2.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_main_battle_tank3_medium"
+		texturefile = "gfx/interface/technologies/USA/LAND/MBT3.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_main_battle_tank4_medium"
+		texturefile = "gfx/interface/technologies/USA/LAND/MBT4.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_main_battle_tank5_medium"
+		texturefile = "gfx/interface/technologies/GEN/LAND/MBT5.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_main_battle_tank6_medium"
+		texturefile = "gfx/interface/technologies/USA/LAND/MBT6.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_main_battle_tank7_medium"
+		texturefile = "gfx/interface/technologies/USA/LAND/MBT7.dds"
+	}
 
 	SpriteType = {
 		name = "GFX_USA_basic_heavy_tank_medium"

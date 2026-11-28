@@ -1,0 +1,22 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_rangers_tech4_medium"
+		texturefile = "gfx/interface/technologies/rangers_medium.dds"
+		alwaystransparent = yes
+	}
+	SpriteType = {
+		name = "GFX_rangers_tech5_medium"
+		texturefile = "gfx/interface/technologies/rangers_medium.dds"
+		alwaystransparent = yes
+	}
+	SpriteType = {
+		name = "GFX_rangers_tech6_medium"
+		texturefile = "gfx/interface/technologies/rangers_medium.dds"
+		alwaystransparent = yes
+	}
+	SpriteType = {
+		name = "GFX_rangers_tech7_medium"
+		texturefile = "gfx/interface/technologies/rangers_medium.dds"
+		alwaystransparent = yes
+	}
+}

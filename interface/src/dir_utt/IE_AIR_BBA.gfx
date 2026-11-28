@@ -2109,11 +2109,11 @@ spriteTypes = {
 	}
 	SpriteType = {
 		name = "GFX_GER_light_plane_5_medium"
-		texturefile = "gfx/interface/technologies/GER_light_plane_5.dds"
+		texturefile = "gfx/interface/technologies/GER/AIR/FRJ1.dds"
 	}
 	SpriteType = {
 		name = "GFX_GER_light_plane_6_medium"
-		texturefile = "gfx/interface/technologies/GER_light_plane_6.dds"
+		texturefile = "gfx/interface/technologies/GER/AIR/FRJ2.dds"
 	}
 	SpriteType = {
 		name = "GFX_GER_medium_plane_1_medium"

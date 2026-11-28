@@ -1,0 +1,34 @@
+spriteTypes = {
+ spriteType = {
+  name = "GFX_ger_e50_standardpanzer_grey_equipment_icon"
+  texturefile = "gfx/interface/equipmentdesigner/tanks/ger_e50_standardpanzer_grey_icon.dds"
+ }
+ spriteType = {
+  name = "GFX_ger_e50_jagdpanzer_grey_equipment_icon"
+  texturefile = "gfx/interface/equipmentdesigner/tanks/ger_e50_jagdpanzer_grey_icon.dds"
+ }
+ spriteType = {
+  name = "GFX_ger_e50_panzerhaubitze_grey_equipment_icon"
+  texturefile = "gfx/interface/equipmentdesigner/tanks/ger_e50_panzerhaubitze_grey_icon.dds"
+ }
+ spriteType = {
+  name = "GFX_ger_e50_flakpanzer_grey_equipment_icon"
+  texturefile = "gfx/interface/equipmentdesigner/tanks/ger_e50_flakpanzer_grey_icon.dds"
+ }
+ spriteType = {
+  name = "GFX_ger_e50_standardpanzer_woodland_equipment_icon"
+  texturefile = "gfx/interface/equipmentdesigner/tanks/ger_e50_standardpanzer_woodland_icon.dds"
+ }
+ spriteType = {
+  name = "GFX_ger_e50_jagdpanzer_woodland_equipment_icon"
+  texturefile = "gfx/interface/equipmentdesigner/tanks/ger_e50_jagdpanzer_woodland_icon.dds"
+ }
+ spriteType = {
+  name = "GFX_ger_e50_panzerhaubitze_woodland_equipment_icon"
+  texturefile = "gfx/interface/equipmentdesigner/tanks/ger_e50_panzerhaubitze_woodland_icon.dds"
+ }
+ spriteType = {
+  name = "GFX_ger_e50_flakpanzer_woodland_equipment_icon"
+  texturefile = "gfx/interface/equipmentdesigner/tanks/ger_e50_flakpanzer_woodland_icon.dds"
+ }
+}

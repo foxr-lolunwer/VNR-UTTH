@@ -1,0 +1,3 @@
+spriteTypes = {
+    spriteType = { name = "GFX_uttnh_bmp1_equipment_icon" texturefile = "gfx/interface/equipmentdesigner/tanks/uttnh_bmp1_icon.dds" }
+}

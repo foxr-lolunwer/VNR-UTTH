@@ -1,0 +1,6 @@
+spriteTypes = {
+ spriteType = {
+  name = "GFX_GER_modern_light_tank_1_medium"
+  texturefile = "gfx/interface/technologies/GER/e10_chassis.dds"
+ }
+}
